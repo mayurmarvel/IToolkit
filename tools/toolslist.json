@@ -697,6 +697,15 @@
       "isOpenSource": "TRUE"
     },
     {
+      "siteName": "LobbyClip",
+      "link": "https://www.lobbyclip.com/",
+      "description": "Two-photo duo clips with paid video generation and a conditional one-time trial; separate photo-layout previews and PNG downloads are free.",
+      "cost": "paid",
+      "tags": "image editing, video, AI, creative",
+      "isOpenSource": "FALSE"
+    },
+
+    {
       "siteName": "Sqoosh",
       "link": "https://squoosh.app/",
       "description": "A free image compressor",
